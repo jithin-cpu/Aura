@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aura — Premium Handcrafted Artisan Collective</title>
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Explore and purchase premium, bespoke handcrafted essentials from independent world-class artisans. Ceramics, leathers, luxury watchmaking, and natural indigo textiles.">
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="style.css">
+  <!-- FontAwesome Icons for Luxurious Aesthetics -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- ==========================================================================
+       Header & Navigation System
+       ========================================================================== -->
+  <header id="site-header">
+    <div class="container header-container">
+      <a href="#" class="brand-logo" id="logo">
+        <i class="fa-solid fa-wind"></i> A U R A
+      </a>
+      
+      <nav aria-label="Main Navigation">
+        <ul>
+          <li><a href="#" class="active" id="nav-home">Home</a></li>
+          <li><a href="#artisans-section" id="nav-artisans">Artisans</a></li>
+          <li><a href="#storefront" id="nav-store">Storefront</a></li>
+          <li><a href="#footer" id="nav-about">About</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="cart-toggle" id="cart-btn" aria-label="Open Shopping Cart">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <span class="cart-badge" id="cart-count">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==========================================================================
+       Hero Intro Banner Section
+       ========================================================================== -->
+  <section class="hero" id="hero">
+    <div class="hero-glow"></div>
+    <div class="hero-glow-secondary"></div>
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="hero-subtitle">Bespoke Handcrafted Luxuries</div>
+        <h1 class="hero-title serif-font"><span class="gradient-text">Where Master Craftsmanship</span><br>Meets Modern Living.</h1>
+        <p class="hero-description">
+          Aura connects you with independent artisans around the globe, creating high-end, limited-run home and lifestyle essentials designed to endure for generations.
+        </p>
+        <div class="hero-actions">
+          <a href="#storefront" class="btn-primary"><i class="fa-solid fa-compass"></i> Explore Storefront</a>
+          <a href="#artisans-section" class="btn-secondary">Meet The Artisans</a>
+        </div>
+      </div>
+      
+      <div class="hero-visual-frame">
+        <div class="hero-img-container">
+          <!-- Premium High-Res Unsplash Editorial Image -->
+          <img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?q=80&w=1200&auto=format&fit=crop" alt="Minimalist luxury desk with premium leather accessories, watch, and sandstone clock" id="hero-showcase-img">
+        </div>
+        <div class="hero-badge-card glass-panel">
+          <h4>Featured Masterpiece</h4>
+          <p>The Zenith Collection by Clara Lindqvist. Hand-cut sandstone, silent German movement.</p>
+          <a href="#storefront" style="font-size: 0.75rem; color: var(--accent); font-weight:600; text-transform:uppercase; letter-spacing:0.05em; display:flex; align-items:center; gap:0.25rem; margin-top:0.25rem;">
+            Discover <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       Artisans Spotlight Section (Introduction Platform)
+       ========================================================================== -->
+  <section class="artisans-section" id="artisans-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">The Hands Behind the Art</span>
+        <h2 class="section-title serif-font">Introducing Our Master Artisans</h2>
+        <p class="section-desc">Every piece has a heartbeat, a origin story, and a creator who poured years of dedicated practice into perfecting its construction.</p>
+      </div>
+
+      <!-- Spotlight Showcase Carousel Grid -->
+      <div class="carousel-container">
+        <!-- Interactive Selectors Pane -->
+        <div class="artisan-selector-pane" id="artisan-selectors">
+          <!-- Dynamic Selectors Injected via JS -->
+        </div>
+
+        <!-- Showcase Detail Board -->
+        <div class="artisan-showcase-board glass-panel" id="artisan-display">
+          <img src="" alt="Artisan Workspace" class="artisan-bg-img" id="artisan-bg">
+          <div class="artisan-glow-overlay"></div>
+          
+          <div class="artisan-showcase-content">
+            <p class="artisan-quote serif-font" id="artisan-quote"></p>
+            <p class="artisan-bio" id="artisan-bio"></p>
+            
+            <div class="artisan-meta">
+              <span class="artisan-stats-pill" id="artisan-location"></span>
+              <button class="btn-primary" id="artisan-shop-btn" style="padding: 0.65rem 1.5rem; font-size:0.8rem;">
+                Shop Collection <i class="fa-solid fa-chevron-right"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive Statistics counter widgets -->
+      <div class="stats-strip">
+        <div class="stat-item glass-panel">
+          <div class="stat-num" id="stat-artisans">0</div>
+          <div class="stat-label">Supported Artisans</div>
+        </div>
+        <div class="stat-item glass-panel">
+          <div class="stat-num" id="stat-orders">0</div>
+          <div class="stat-label">Bespoke Orders Shipped</div>
+        </div>
+        <div class="stat-item glass-panel">
+          <div class="stat-num" id="stat-satisfaction">0</div>
+          <div class="stat-label">Customer Satisfaction Rating</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       Storefront Section
+       ========================================================================== -->
+  <section class="storefront-section" id="storefront">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Exquisite Curations</span>
+        <h2 class="section-title serif-font">The Aura Marketplace</h2>
+        <p class="section-desc">Browse our curated selections of limited-edition craftwork. Filter by artisan or category, and enjoy detailed storyboards for each masterpiece.</p>
+      </div>
+
+      <!-- Live Search & Category Controls Bar -->
+      <div class="storefront-controls">
+        <div class="search-and-sort">
+          <div class="search-box-wrapper">
+            <i class="fa-solid fa-magnifying-glass search-icon"></i>
+            <input type="text" id="search-input" class="search-input" placeholder="Search by product name, details, or creator...">
+          </div>
+          
+          <select id="sort-select" class="sort-select" aria-label="Sort products by option">
+            <option value="default">Sort: Default Curated</option>
+            <option value="price-asc">Price: Low to High</option>
+            <option value="price-desc">Price: High to Low</option>
+            <option value="rating-desc">Highly Rated</option>
+          </select>
+        </div>
+
+        <div class="category-filter-bar" id="category-filters">
+          <button class="filter-pill active" data-category="all">All Specialties</button>
+          <button class="filter-pill" data-category="ceramics">Ceramics</button>
+          <button class="filter-pill" data-category="leather">Leather Goods</button>
+          <button class="filter-pill" data-category="watches">Horology</button>
+          <button class="filter-pill" data-category="apparels">Fine Wear</button>
+        </div>
+      </div>
+
+      <!-- Live Product Catalog Grid -->
+      <div class="product-grid" id="product-grid">
+        <!-- JS Dynamic Population -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       Shopping Cart Sidebar Sliding Drawer
+       ========================================================================== -->
+  <div class="cart-overlay" id="cart-overlay">
+    <div class="cart-drawer" id="cart-drawer">
+      <div class="cart-header">
+        <h3><i class="fa-solid fa-bag-shopping"></i> Shopping Cart <span id="cart-qty-head">(0)</span></h3>
+        <button class="cart-close-btn" id="cart-close" aria-label="Close Shopping Cart">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      
+      <!-- Cart Items Body -->
+      <div class="cart-items-container" id="cart-items-container">
+        <!-- Injected dynamically via JS -->
+      </div>
+
+      <!-- Summary Footer Panel -->
+      <div class="cart-footer">
+        <div class="cart-summary-row">
+          <span>Subtotal</span>
+          <span id="cart-subtotal">$0.00</span>
+        </div>
+        <div class="cart-summary-row">
+          <span>Taxes & Shipping</span>
+          <span style="color: var(--text-muted);">Calculated at Checkout</span>
+        </div>
+        <div class="cart-summary-row total">
+          <span>Estimated Total</span>
+          <span id="cart-total">$0.00</span>
+        </div>
+        <button class="btn-primary checkout-btn" id="proceed-checkout-btn">
+          Proceed to Checkout <i class="fa-solid fa-credit-card"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       Product Detail Overlay Modal
+       ========================================================================== -->
+  <div class="modal-overlay" id="product-modal-overlay">
+    <div class="modal-container" id="product-modal-container">
+      <button class="modal-close-btn" id="modal-close" aria-label="Close Product View">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      
+      <div class="modal-gallery">
+        <img src="" alt="Product Showcase" class="modal-main-img" id="modal-img">
+      </div>
+      
+      <div class="modal-info-panel">
+        <span class="modal-category" id="modal-category"></span>
+        <h3 class="modal-title" id="modal-title"></h3>
+        
+        <p class="modal-creator-tag">
+          Crafted by: <strong id="modal-creator"></strong>
+        </p>
+        
+        <div class="modal-rating-row">
+          <div id="modal-stars"></div>
+          <span id="modal-rating-val"></span>
+        </div>
+        
+        <div class="modal-price" id="modal-price"></div>
+        <p class="modal-description" id="modal-description"></p>
+        
+        <div class="modal-action-row">
+          <button class="btn-primary" id="modal-add-to-cart" style="flex-grow: 1;">
+            Add to Shopping Cart <i class="fa-solid fa-cart-plus"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       Checkout Wizard System Modal
+       ========================================================================== -->
+  <div class="modal-overlay checkout-modal" id="checkout-modal-overlay">
+    <div class="checkout-container glass-panel">
+      <button class="modal-close-btn" id="checkout-close" aria-label="Close Checkout">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <!-- Step Indicator Header -->
+      <div class="checkout-progress-bar">
+        <div class="checkout-progress-line"></div>
+        <div class="checkout-progress-line-active" id="progress-line"></div>
+        
+        <div class="progress-step active" data-step="1">1</div>
+        <div class="progress-step" data-step="2">2</div>
+        <div class="progress-step" data-step="3">3</div>
+      </div>
+
+      <!-- STEP 1: SHIPPING INFORMATION -->
+      <div class="checkout-step-panel active" id="step-1-panel">
+        <h3>Shipping Details</h3>
+        <form id="shipping-form" onsubmit="event.preventDefault();">
+          <div class="form-group">
+            <label for="ship-name">Full Name</label>
+            <input type="text" id="ship-name" class="form-input" placeholder="e.g. Johnathan Doe" required>
+          </div>
+          <div class="form-group">
+            <label for="ship-email">Email Address</label>
+            <input type="email" id="ship-email" class="form-input" placeholder="e.g. john@example.com" required>
+          </div>
+          <div class="form-group">
+            <label for="ship-address">Street Address</label>
+            <input type="text" id="ship-address" class="form-input" placeholder="e.g. 742 Evergreen Terrace" required>
+          </div>
+          <div class="form-group-row">
+            <div class="form-group">
+              <label for="ship-city">City</label>
+              <input type="text" id="ship-city" class="form-input" placeholder="e.g. Chicago" required>
+            </div>
+            <div class="form-group">
+              <label for="ship-zip">Zip/Postal Code</label>
+              <input type="text" id="ship-zip" class="form-input" placeholder="e.g. 60601" required>
+            </div>
+          </div>
+        </form>
+      </div>
+
+      <!-- STEP 2: PAYMENT METHOD (DYNAMIC SIMULATOR) -->
+      <div class="checkout-step-panel" id="step-2-panel">
+        <h3>Bespoke Payment Gateway</h3>
+        
+        <!-- Live Card Simulator Graphic -->
+        <div class="card-simulator">
+          <div class="card-logo">AURA EXCLUSIVE</div>
+          <div class="card-number-display" id="sim-card-num">•••• •••• •••• ••••</div>
+          <div class="card-bottom-row">
+            <div class="card-holder-display">
+              <span class="card-label">Cardholder</span>
+              <span class="card-val" id="sim-card-name">CARDHOLDER NAME</span>
+            </div>
+            <div class="card-expiry-display">
+              <span class="card-label">Expires</span>
+              <span class="card-val" id="sim-card-expiry">MM/YY</span>
+            </div>
+          </div>
+        </div>
+
+        <form id="payment-form" onsubmit="event.preventDefault();">
+          <div class="form-group">
+            <label for="pay-name">Name on Card</label>
+            <input type="text" id="pay-name" class="form-input" placeholder="Name" required maxlength="25">
+          </div>
+          <div class="form-group">
+            <label for="pay-number">Card Number</label>
+            <input type="text" id="pay-number" class="form-input" placeholder="4111 2222 3333 4444" required maxlength="19">
+          </div>
+          <div class="form-group-row">
+            <div class="form-group">
+              <label for="pay-expiry">Expiry Date</label>
+              <input type="text" id="pay-expiry" class="form-input" placeholder="MM/YY" required maxlength="5">
+            </div>
+            <div class="form-group">
+              <label for="pay-cvv">CVV</label>
+              <input type="text" id="pay-cvv" class="form-input" placeholder="123" required maxlength="3">
+            </div>
+          </div>
+        </form>
+      </div>
+
+      <!-- STEP 3: TRANSACTION SUCCESS & PRINTABLE RECEIPT -->
+      <div class="checkout-step-panel" id="step-3-panel">
+        <div class="receipt-box" id="invoice-receipt">
+          <div class="receipt-header">
+            <i class="fa-regular fa-circle-check"></i>
+            <h4>Bespoke Order Confirmed</h4>
+            <p style="font-size: 0.75rem; color: var(--text-muted); margin-top: 0.25rem;">Invoice No: <span id="receipt-id">#AURA-9824-2194</span></p>
+          </div>
+          
+          <div class="receipt-items" id="receipt-invoice-items">
+            <!-- Dynamic receipts list -->
+          </div>
+          
+          <div class="receipt-summary">
+            <div class="receipt-item-row">
+              <span>Bespoke Handcrafted Shipping</span>
+              <span style="color: var(--accent); font-weight:600;">FREE</span>
+            </div>
+            <div class="receipt-item-row" style="border-top:1px solid var(--border-light); padding-top:0.5rem; font-weight:700; color:var(--text-primary);">
+              <span>Charged Total</span>
+              <span id="receipt-total">$0.00</span>
+            </div>
+          </div>
+        </div>
+
+        <p style="font-size:0.85rem; color:var(--text-secondary); text-align:center; line-height:1.6;">
+          Your artisanal masterpieces are now scheduled for custom packaging. A confirmation receipt and live shipping details have been sent to <strong id="receipt-email">your email</strong>.
+        </p>
+      </div>
+
+      <!-- Wizard Action Controls -->
+      <div class="checkout-actions">
+        <button class="btn-secondary" id="checkout-back-btn" style="visibility: hidden;">Back</button>
+        <button class="btn-primary" id="checkout-next-btn">Next Step <i class="fa-solid fa-arrow-right"></i></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       Footer Section
+       ========================================================================== -->
+  <footer id="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#" class="footer-brand-logo"><i class="fa-solid fa-wind"></i> A U R A</a>
+        <p>
+          An international collective of independent artisans, dedicated to preserving legacy handicraft techniques and translating them into contemporary premium essentials.
+        </p>
+      </div>
+      
+      <div class="footer-links-col">
+        <h5>Our Specialties</h5>
+        <ul>
+          <li><a href="#storefront" class="category-quick-link" data-category="ceramics">Handfired Stoneware</a></li>
+          <li><a href="#storefront" class="category-quick-link" data-category="leather">Horween Shell Leather</a></li>
+          <li><a href="#storefront" class="category-quick-link" data-category="watches">Bespoke Horology</a></li>
+          <li><a href="#storefront" class="category-quick-link" data-category="apparels">Organic Dyed Silks</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-col">
+        <h5>Learn More</h5>
+        <ul>
+          <li><a href="#artisans-section">Our Philosophy</a></li>
+          <li><a href="#footer">Direct Impact Model</a></li>
+          <li><a href="#footer">Lifetime Guarantee</a></li>
+          <li><a href="#footer">Custom Commissions</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-col">
+        <h5>Reach Out</h5>
+        <ul>
+          <li><span style="color:var(--text-primary); font-weight:500;">Inquiries:</span> support@auracollective.design</li>
+          <li><span style="color:var(--text-primary); font-weight:500;">Phone:</span> +1 (312) 555-0182</li>
+          <li><span style="color:var(--text-primary); font-weight:500;">Gallery:</span> Chicago, Illinois</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <div>&copy; 2026 Aura Artisan Collective. Crafted with deliberate focus. All Rights Reserved.</div>
+      <div class="footer-socials">
+        <a href="#" aria-label="Aura Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="Aura Pinterest"><i class="fa-brands fa-pinterest"></i></a>
+        <a href="#" aria-label="Aura Twitter"><i class="fa-brands fa-square-x-twitter"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Core Javascript Controllers -->
+  <script src="app.js"></script>
+</body>
+</html>
